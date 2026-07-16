@@ -25,29 +25,29 @@ body {
 .container { width: 100%; max-width: 560px; }
 .header { margin-bottom: 32px; }
 .header h1 { font-size: 22px; font-weight: 600; letter-spacing: -.3px; color: #fff; }
-.header p  { margin-top: 6px; font-size: 13px; color: #666; line-height: 1.5; }
+.header p  { margin-top: 6px; font-size: 13px; color: #aaa; line-height: 1.5; }
 .card { background: #111; border: 1px solid #222; border-radius: 12px; padding: 28px; }
 .section-label {
   font-size: 10px; font-weight: 700; letter-spacing: 1px;
-  text-transform: uppercase; color: #333;
-  margin: 22px 0 14px; padding-bottom: 8px; border-bottom: 1px solid #1a1a1a;
+  text-transform: uppercase; color: #888;
+  margin: 22px 0 14px; padding-bottom: 8px; border-bottom: 1px solid #222;
 }
 .section-label:first-child { margin-top: 0; }
 .field { margin-bottom: 14px; }
 .field label {
   display: flex; align-items: center; gap: 6px;
   font-size: 11px; font-weight: 600; letter-spacing: .8px;
-  text-transform: uppercase; color: #555; margin-bottom: 6px;
+  text-transform: uppercase; color: #aaa; margin-bottom: 6px;
 }
-.field label .opt { font-size: 10px; font-weight: 400; text-transform: none; letter-spacing: 0; color: #333; }
+.field label .opt { font-size: 10px; font-weight: 400; text-transform: none; letter-spacing: 0; color: #666; }
 .field input, .field select, .field textarea {
   width: 100%; padding: 11px 14px;
   background: #0a0a0a; border: 1px solid #2a2a2a; border-radius: 8px;
   color: #e8e8e8; font-size: 14px; outline: none;
   transition: border-color .2s; font-family: inherit;
 }
-.field input::placeholder, .field textarea::placeholder { color: #3a3a3a; }
-.field input:focus, .field select:focus, .field textarea:focus { border-color: #555; }
+.field input::placeholder, .field textarea::placeholder { color: #555; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: #666; }
 .field textarea { resize: vertical; min-height: 72px; }
 .field select option { background: #111; }
 .btn {
@@ -62,7 +62,7 @@ body {
 .qr-result { text-align: center; }
 .qr-result p.label {
   font-size: 11px; font-weight: 600; letter-spacing: .8px;
-  text-transform: uppercase; color: #555; margin-bottom: 16px;
+  text-transform: uppercase; color: #aaa; margin-bottom: 16px;
 }
 .qr-result img { border: 8px solid #fff; border-radius: 10px; max-width: 200px; }
 .qr-actions { margin-top: 16px; }
@@ -96,7 +96,7 @@ QR_STYLE_CSS = """
   width: 38px; height: 38px; border-radius: 5px;
   display: flex; align-items: center; justify-content: center; font-size: 18px;
 }
-.qr-style-opt .swatch span { font-size: 10px; color: #555; text-align: center; }
+.qr-style-opt .swatch span { font-size: 10px; color: #aaa; text-align: center; }
 .shape-row { display: flex; gap: 10px; margin-top: 4px; }
 .shape-opt { position: relative; flex: 1; cursor: pointer; }
 .shape-opt input[type=radio] { position: absolute; opacity: 0; width: 0; height: 0; }
@@ -104,7 +104,7 @@ QR_STYLE_CSS = """
   display: flex; align-items: center; justify-content: center; gap: 8px;
   padding: 10px; border: 2px solid #222; border-radius: 9px;
   background: #0a0a0a; transition: border-color .2s;
-  font-size: 12px; color: #555;
+  font-size: 12px; color: #aaa;
 }
 .shape-opt input:checked + .swatch { border-color: #fff; color: #fff; }
 """
@@ -211,7 +211,7 @@ LANDING_HTML = """
       font-size: 22px; flex-shrink: 0;
     }
     .type-info h2 { font-size: 15px; font-weight: 600; color: #fff; margin-bottom: 4px; }
-    .type-info p  { font-size: 12px; color: #555; line-height: 1.5; }
+    .type-info p  { font-size: 12px; color: #aaa; line-height: 1.5; }
     .type-tag {
       margin-top: 6px; display: inline-block;
       padding: 2px 8px; border-radius: 999px;
@@ -233,7 +233,7 @@ LANDING_HTML = """
         <div class="type-info">
           <h2>Lost Item Tag</h2>
           <p>For bags, wallets, keys, laptops — anything you might lose. Shows contact buttons when scanned. Your phone and email stay hidden.</p>
-          <span class="type-tag" style="background:#1e1e1e; color:#666;">Call &middot; SMS &middot; Email &middot; WhatsApp</span>
+          <span class="type-tag" style="background:#1e1e1e; color:#aaa;">Call &middot; SMS &middot; Email &middot; WhatsApp</span>
         </div>
       </a>
 
@@ -242,7 +242,7 @@ LANDING_HTML = """
         <div class="type-info">
           <h2>Helmet / Medical ID Tag</h2>
           <p>For riders and cyclists. Stores blood group, medical notes, emergency contacts and address. Critical in an accident — anyone who scans gets everything they need.</p>
-          <span class="type-tag" style="background:#2a0000; color:#a04040;">Medical Emergency Use</span>
+          <span class="type-tag" style="background:#2a0000; color:#e07070;">Medical Emergency Use</span>
         </div>
       </a>
 
@@ -251,7 +251,7 @@ LANDING_HTML = """
         <div class="type-info">
           <h2>Custom Tag</h2>
           <p>Build your own. Add as many fields as you want with your own labels. Useful for equipment, packages, pets, vehicles — anything.</p>
-          <span class="type-tag" style="background:#0e0e2a; color:#4a4a8a;">Fully Customizable</span>
+          <span class="type-tag" style="background:#0e0e2a; color:#8888cc;">Fully Customizable</span>
         </div>
       </a>
 
@@ -276,7 +276,7 @@ LOST_ADMIN_HTML = """
 <body>
   <div class="container">
     <div class="header">
-      <a href="/" style="font-size:12px;color:#444;text-decoration:none;">&#8592; Back</a>
+      <a href="/" style="font-size:12px;color:#888;text-decoration:none;">&#8592; Back</a>
       <h1 style="margin-top:10px;">Lost Item Tag</h1>
       <p>Owner details encoded into the QR — no database needed.</p>
     </div>
@@ -352,8 +352,8 @@ HELMET_ADMIN_HTML = """
     .blood-opt input { position: absolute; opacity: 0; width: 0; height: 0; }
     .blood-opt .bg {
       display: flex; align-items: center; justify-content: center;
-      padding: 10px; border: 2px solid #222; border-radius: 8px;
-      background: #0a0a0a; font-size: 13px; font-weight: 700; color: #666;
+      padding: 10px; border: 2px solid #333; border-radius: 8px;
+      background: #0a0a0a; font-size: 13px; font-weight: 700; color: #aaa;
       transition: border-color .2s, color .2s;
     }
     .blood-opt input:checked + .bg { border-color: #c0392b; color: #e05050; }
@@ -362,7 +362,7 @@ HELMET_ADMIN_HTML = """
 <body>
   <div class="container">
     <div class="header">
-      <a href="/" style="font-size:12px;color:#444;text-decoration:none;">&#8592; Back</a>
+      <a href="/" style="font-size:12px;color:#888;text-decoration:none;">&#8592; Back</a>
       <h1 style="margin-top:10px;">Helmet / Medical ID Tag</h1>
       <p>For riders and cyclists. Scanned in an emergency to get critical details instantly.</p>
     </div>
@@ -488,41 +488,41 @@ CUSTOM_ADMIN_HTML = """
       outline: none !important;
       width: 100%;
     }
-    .custom-row input::placeholder { color: #2e2e2e !important; }
+    .custom-row input::placeholder { color: #555 !important; }
     .custom-row .divider-v {
       width: 1px; height: 20px; background: #222; flex-shrink: 0;
     }
     .remove-btn {
       width: 30px; height: 30px;
       display: flex; align-items: center; justify-content: center;
-      background: transparent; border: 1px solid #222;
-      border-radius: 6px; color: #333; font-size: 14px;
+      background: transparent; border: 1px solid #333;
+      border-radius: 6px; color: #888; font-size: 14px;
       cursor: pointer; transition: color .15s, border-color .15s;
       flex-shrink: 0; padding: 0; line-height: 1;
     }
-    .remove-btn:hover { color: #c0392b; border-color: #c0392b; }
+    .remove-btn:hover { color: #e05050; border-color: #e05050; }
     .add-field-btn {
       width: 100%; padding: 11px; background: transparent;
-      border: 1px dashed #1e1e1e; border-radius: 9px;
-      color: #333; font-size: 13px; cursor: pointer;
+      border: 1px dashed #333; border-radius: 9px;
+      color: #888; font-size: 13px; cursor: pointer;
       transition: border-color .2s, color .2s; margin-top: 4px;
       font-family: inherit;
     }
-    .add-field-btn:hover { border-color: #444; color: #666; }
+    .add-field-btn:hover { border-color: #666; color: #ccc; }
     .col-headers {
       display: grid; grid-template-columns: 1fr 2fr 36px;
       gap: 8px; padding: 0 12px; margin-bottom: 6px;
     }
     .col-headers span {
       font-size: 10px; font-weight: 600; letter-spacing: .7px;
-      text-transform: uppercase; color: #2a2a2a;
+      text-transform: uppercase; color: #888;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="header">
-      <a href="/" style="font-size:12px;color:#444;text-decoration:none;">&#8592; Back</a>
+      <a href="/" style="font-size:12px;color:#888;text-decoration:none;">&#8592; Back</a>
       <h1 style="margin-top:10px;">Custom Tag</h1>
       <p>Add any fields you want. Give each one a label and a value.</p>
     </div>
@@ -608,10 +608,10 @@ LOST_VIEW_HTML = """
       display: inline-block; padding: 4px 12px; background: #1e1e1e;
       border: 1px solid #2a2a2a; border-radius: 999px;
       font-size: 11px; font-weight: 600; letter-spacing: .8px;
-      text-transform: uppercase; color: #666; margin-bottom: 20px;
+      text-transform: uppercase; color: #aaa; margin-bottom: 20px;
     }
     .card h1 { font-size: 28px; font-weight: 700; letter-spacing: -.5px; color: #fff; line-height: 1.2; }
-    .card .subtitle { margin-top: 8px; font-size: 13px; color: #555; }
+    .card .subtitle { margin-top: 8px; font-size: 13px; color: #aaa; }
     .actions { display: flex; flex-direction: column; gap: 10px; }
     .btn {
       display: flex; align-items: center; gap: 14px;
@@ -628,7 +628,7 @@ LOST_VIEW_HTML = """
     }
     .btn-secondary .btn-icon { background: rgba(255,255,255,.05); }
     .btn-text .label { display: block; }
-    .btn-text .sub { display: block; font-size: 11px; font-weight: 400; opacity: .4; margin-top: 2px; }
+    .btn-text .sub { display: block; font-size: 11px; font-weight: 400; opacity: .7; margin-top: 2px; }
   </style>
 </head>
 <body>
@@ -704,7 +704,7 @@ HELMET_VIEW_HTML = """
       margin: 0 auto 14px;
     }
     .name { font-size: 24px; font-weight: 700; color: #fff; }
-    .age  { font-size: 13px; color: #555; margin-top: 4px; }
+    .age  { font-size: 13px; color: #aaa; margin-top: 4px; }
     .info-grid {
       display: grid; grid-template-columns: 1fr; gap: 8px;
       text-align: left; margin: 20px 0;
@@ -715,9 +715,9 @@ HELMET_VIEW_HTML = """
     }
     .info-row .info-label {
       font-size: 10px; font-weight: 700; letter-spacing: .8px;
-      text-transform: uppercase; color: #444; margin-bottom: 3px;
+      text-transform: uppercase; color: #888; margin-bottom: 3px;
     }
-    .info-row .info-val { font-size: 13px; color: #ccc; }
+    .info-row .info-val { font-size: 13px; color: #e0e0e0; }
     .actions { display: flex; flex-direction: column; gap: 10px; }
     .btn {
       display: flex; align-items: center; gap: 14px;
@@ -734,12 +734,12 @@ HELMET_VIEW_HTML = """
       font-size: 16px; flex-shrink: 0; background: rgba(0,0,0,.12);
     }
     .btn-text .label { display: block; }
-    .btn-text .sub { display: block; font-size: 11px; font-weight: 400; opacity: .5; margin-top: 2px; }
+    .btn-text .sub { display: block; font-size: 11px; font-weight: 400; opacity: .7; margin-top: 2px; }
     .section-title {
       font-size: 10px; font-weight: 700; letter-spacing: 1px;
-      text-transform: uppercase; color: #333;
+      text-transform: uppercase; color: #888;
       margin: 20px 0 10px; text-align: left;
-      padding-bottom: 8px; border-bottom: 1px solid #1a1a1a;
+      padding-bottom: 8px; border-bottom: 1px solid #222;
     }
   </style>
 </head>
@@ -834,9 +834,9 @@ CUSTOM_VIEW_HTML = """
     .card { border-radius: 16px; padding: 28px; }
     .badge {
       display: inline-block; padding: 4px 12px; background: #0e0e2a;
-      border: 1px solid #1a1a4a; border-radius: 999px;
+      border: 1px solid #2a2a5a; border-radius: 999px;
       font-size: 11px; font-weight: 600; letter-spacing: .8px;
-      text-transform: uppercase; color: #4a4a8a; margin-bottom: 16px;
+      text-transform: uppercase; color: #8888cc; margin-bottom: 16px;
     }
     .card h1 { font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 20px; }
     .field-list { display: flex; flex-direction: column; gap: 8px; }
@@ -846,9 +846,9 @@ CUSTOM_VIEW_HTML = """
     }
     .field-item .f-label {
       font-size: 10px; font-weight: 700; letter-spacing: .8px;
-      text-transform: uppercase; color: #444; margin-bottom: 3px;
+      text-transform: uppercase; color: #888; margin-bottom: 3px;
     }
-    .field-item .f-val { font-size: 14px; color: #ccc; }
+    .field-item .f-val { font-size: 14px; color: #e0e0e0; }
   </style>
 </head>
 <body>
