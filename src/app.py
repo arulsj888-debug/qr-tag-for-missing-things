@@ -286,21 +286,21 @@ LOST_ADMIN_HTML = """
         <div class="section-label">Owner Info</div>
         <div class="field">
           <label>Owner Name</label>
-          <input type="text" name="name" placeholder="e.g. Arul" required>
+          <input type="text" name="name" placeholder="e.g. name" required>
         </div>
         <div class="field">
           <label>Phone Number</label>
-          <input type="tel" name="phone" placeholder="e.g. +919876543210" required>
+          <input type="tel" name="phone" placeholder="e.g. +910000000000" required>
         </div>
         <div class="field">
           <label>Email Address</label>
-          <input type="email" name="email" placeholder="e.g. arul@email.com" required>
+          <input type="email" name="email" placeholder="e.g. name@email.com" required>
         </div>
 
         <div class="section-label">Optional Contacts</div>
         <div class="field">
           <label>WhatsApp Number <span class="opt">(optional)</span></label>
-          <input type="tel" name="whatsapp" placeholder="e.g. +919876543210">
+          <input type="tel" name="whatsapp" placeholder="e.g. +910000000000">
         </div>
         <div class="field">
           <label>Profile / Social URL <span class="opt">(optional)</span></label>
@@ -372,7 +372,7 @@ HELMET_ADMIN_HTML = """
         <div class="section-label">Personal Info</div>
         <div class="field">
           <label>Full Name</label>
-          <input type="text" name="name" placeholder="e.g. Arul" required>
+          <input type="text" name="name" placeholder="e.g. name" required>
         </div>
         <div class="field">
           <label>Age</label>
@@ -408,25 +408,25 @@ HELMET_ADMIN_HTML = """
         <div class="section-label">Emergency Contacts</div>
         <div class="field">
           <label>Contact 1 Name</label>
-          <input type="text" name="ec1_name" placeholder="e.g. Priya (Wife)" required>
+          <input type="text" name="ec1_name" placeholder="e.g. name (Wife)" required>
         </div>
         <div class="field">
           <label>Contact 1 Phone</label>
-          <input type="tel" name="ec1_phone" placeholder="e.g. +919876543210" required>
+          <input type="tel" name="ec1_phone" placeholder="e.g. +910000000000" required>
         </div>
         <div class="field">
           <label>Contact 2 Name <span class="opt">(optional)</span></label>
-          <input type="text" name="ec2_name" placeholder="e.g. Ravi (Father)">
+          <input type="text" name="ec2_name" placeholder="e.g. name (Father)">
         </div>
         <div class="field">
           <label>Contact 2 Phone <span class="opt">(optional)</span></label>
-          <input type="tel" name="ec2_phone" placeholder="e.g. +919876543210">
+          <input type="tel" name="ec2_phone" placeholder="e.g. +910000000000">
         </div>
 
         <div class="section-label">Address &amp; Location</div>
         <div class="field">
           <label>Home Address</label>
-          <textarea name="address" placeholder="e.g. 12, Anna Nagar, Chennai - 600040" required></textarea>
+          <textarea name="address" placeholder="e.g. 12, Address - 000000" required></textarea>
         </div>
         <div class="field">
           <label>Google Maps Link <span class="opt">(optional)</span></label>
@@ -542,7 +542,7 @@ CUSTOM_ADMIN_HTML = """
         <div id="fieldsContainer">
           <div class="custom-row">
             <input type="text" name="field_label[]" placeholder="e.g. Owner" required>
-            <input type="text" name="field_value[]" placeholder="e.g. Arul" required>
+            <input type="text" name="field_value[]" placeholder="e.g. name" required>
             <button type="button" class="remove-btn" onclick="removeRow(this)">&#215;</button>
           </div>
           <div class="custom-row">
